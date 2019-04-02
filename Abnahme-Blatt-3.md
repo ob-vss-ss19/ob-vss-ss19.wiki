@@ -1,2 +1,66 @@
-Tragen Sie sich bitte in den Slots mit Namen und Link zu Ihrem Repository ein:
+Tragen Sie sich bitte **einzeln** in die Liste mit Namen und Link zu Ihrem Repository ein.
+Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinander ein.
 
+### Teilgruppe 1, 14.05.2019, 11:45 - 13:15
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+
+### Teilgruppe 2, 16.05.2019, 10:00 - 11:30
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+
+### Teilgruppe 3, 14.05.2019, 17:00 - 18:30
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
