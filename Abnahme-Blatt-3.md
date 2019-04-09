@@ -3,7 +3,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 
 ### Teilgruppe 1, 14.05.2019, 11:45 - 13:15
 
-1.
+1. jo-code (Link TODO)
 2.
 3.
 4.
