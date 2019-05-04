@@ -27,7 +27,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 
 1. wildeKaiserin [Repo king_kaiserin](https://github.com/ob-vss-ss19/blatt-3-king_kaiserin)
 2. maxiking203 [Repo king_kaiserin](https://github.com/ob-vss-ss19/blatt-3-king_kaiserin)
-3.
+3. Gaul, Maximilian [Repo Bresenham](https://github.com/ob-vss-ss19/blatt-3-abgabe_gaul_m)
 4.
 5.
 6.
