@@ -18,7 +18,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 13. flori-uni [Repo unknown-error](https://github.com/ob-vss-ss19/blatt-3-unknown-error)
 14. siebermichael [Repo unknown-error](https://github.com/ob-vss-ss19/blatt-3-unknown-error)
 15. Fuchs, Michael [Repo gopher](https://github.com/ob-vss-ss19/blatt-3-gopher)
-16.
+16. Kirner, Lukas [Repo gopher](https://github.com/ob-vss-ss19/blatt-3-gopher)
 17.
 18.
 19.
