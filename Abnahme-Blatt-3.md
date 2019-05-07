@@ -7,7 +7,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 2. fo-code [Repo teamcaipi](https://github.com/ob-vss-ss19/blatt-3-teamcaipi)
 3. jjxxs [Repo goda](https://github.com/ob-vss-ss19/blatt-3-goda)
 4. meinkr4ft [Repo - nammer](https://github.com/ob-vss-ss19/blatt-3-nammer)
-5. 
+5. Schmidt, Markus [Repository](https://github.com/ob-vss-ss19/blatt-3-team-1.git)
 6. bennyboer [Repository Team `sudo`](https://github.com/ob-vss-ss19/blatt-3-sudo)
 7. Gleydar [Repository Team `sudo`](https://github.com/ob-vss-ss19/blatt-3-sudo)
 8. Plateria [Repository Team `lan`](https://github.com/ob-vss-ss19/blatt-3-lan)
