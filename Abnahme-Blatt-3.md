@@ -21,7 +21,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 16. Kirner, Lukas [Repo gopher](https://github.com/ob-vss-ss19/blatt-3-gopher)
 17. xXxH4n5Wur5t360NoPullsxXx [Repo obcode](https://github.com/ob-vss-ss19/blatt-3-obcode)
 18. Stortz, Lorenz [Repository](https://github.com/ob-vss-ss19/blatt-3-stortz)
-19.
+19. Lallinger, Patrick [Repository](https://github.com/ob-vss-ss19/blatt-3-lallinger)
 
 ### Teilgruppe 2, 16.05.2019, 10:00 - 11:30
 
