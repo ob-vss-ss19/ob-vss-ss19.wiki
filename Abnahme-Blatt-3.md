@@ -31,7 +31,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 4. Gaiser, Paripovic [Repo team123](https://github.com/orgs/ob-vss-ss19/teams/team123/repositories)
 5. Mai, Duc [Repo `vanilla-caramel`](https://github.com/ob-vss-ss19/blatt-3-vanilla-caramel)
 6. Colberg, Raphael [Repo `vanilla-caramel`](https://github.com/ob-vss-ss19/blatt-3-vanilla-caramel)
-7.
+7. Stiglmeier, Andreas [Repo Stiglmeierl`](https://github.com/ob-vss-ss19/blatt-3-stiglmeier)
 8.
 9.
 10.
