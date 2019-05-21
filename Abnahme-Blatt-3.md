@@ -21,10 +21,9 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 16. Kirner, Lukas [Repo gopher](https://github.com/ob-vss-ss19/blatt-3-gopher)
 17. xXxH4n5Wur5t360NoPullsxXx [Repo obcode](https://github.com/ob-vss-ss19/blatt-3-obcode)
 18. Stortz, Lorenz [Repository](https://github.com/ob-vss-ss19/blatt-3-stortz)
-19. Lallinger, Patrick [Repository](https://github.com/ob-vss-ss19/blatt-3-lallinger)
-20. Beckmann, Carsten [Repository Team `Team`](https://github.com/ob-vss-ss19/blatt-3-team-team)
-21. Menhart, Paul [Repository Team `Team`](https://github.com/ob-vss-ss19/blatt-3-team-team)
-22. Scalet, Mario [Repository](https://github.com/ob-vss-ss19/blatt-3-team)
+19. Beckmann, Carsten [Repository Team `Team`](https://github.com/ob-vss-ss19/blatt-3-team-team)
+20. Menhart, Paul [Repository Team `Team`](https://github.com/ob-vss-ss19/blatt-3-team-team)
+21. Scalet, Mario [Repository](https://github.com/ob-vss-ss19/blatt-3-team)
 
 ### Teilgruppe 2, 16.05.2019, 10:00 - 11:30
 
@@ -39,7 +38,7 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 9. Krivoj, Dimitri [Repo `forever_alone`](https://github.com/ob-vss-ss19/blatt-3-forever_alone)
 10. Martin, Doerner [Repository](https://github.com/ob-vss-ss19/blatt-3-mwdoerner)
 11. Baumann, Sebastian [Repository](https://github.com/ob-vss-ss19/blatt-3-baschte)
-12.
+12. Lallinger, Patrick [Repository](https://github.com/ob-vss-ss19/blatt-3-lallinger)
 13.
 14.
 15.
