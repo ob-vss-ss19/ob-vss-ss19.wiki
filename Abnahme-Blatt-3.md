@@ -53,8 +53,8 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 
 ### Teilgruppe 3, 14.05.2019, 17:00 - 18:30
 
-1.
-2.
+1. Schäfer, Julia [Repository](https://github.com/ob-vss-ss19/blatt-3-blackpink)
+2. Bötnagel, Vanessa [Repository](https://github.com/ob-vss-ss19/blatt-3-blackpink)
 3.
 4.
 5.
