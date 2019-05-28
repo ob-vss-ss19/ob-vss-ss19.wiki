@@ -25,6 +25,8 @@ Wenn Sie zu zweit in einem Team sind, tragen Sie sich beide direkt hintereinande
 20. Menhart, Paul [Repository Team `Team`](https://github.com/ob-vss-ss19/blatt-3-team-team)
 21. Scalet, Mario [Repository](https://github.com/ob-vss-ss19/blatt-3-team)
 22. Diery, Kristina [Repository](https://github.com/ob-vss-ss19/blatt-3-kd)
+23. Peither, Felix [Repository](https://github.com/ob-vss-ss19/blatt-3-cheeseburger)
+24. Bartolovic, Eduard [Repository](https://github.com/ob-vss-ss19/blatt-3-cheeseburger)
 
 ### Teilgruppe 2, 16.05.2019, 10:00 - 11:30
 
