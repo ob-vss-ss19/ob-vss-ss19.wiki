@@ -1,0 +1,15 @@
+Bereiten Sie für die Abnahme am 4.7. und 9.7. folgendes vor und tragen Sie sich in der Liste ein:
+
+Bereiten Sie für die beiden auf dem Aufgabenblatt angegebenen Szenarien ein Script vor, so dass das Herstellen dieser nur wenig Zeit beansprucht.
+
+Die Abgaben werden von Prof. Zugenmaier in der eingetragenen Reihenfolge abgenommen. Seien Sie **fair** und tragen Sie sich nur am Ende einer der beiden Listen ein.
+
+### 04.07.19, 10:00 - 12:15
+
+1. ...
+1. ...
+
+### 09.07.19, 10:00 - 12:15
+
+1. ...
+1. ...
