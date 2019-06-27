@@ -7,7 +7,7 @@ Die Abgaben werden von Prof. Zugenmaier in der eingetragenen Reihenfolge abgenom
 ### 04.07.19, 10:00 - 12:15
 
 1. Paul Menhart, Carsten Beckmann [https://github.com/ob-vss-ss19/blatt-4-teamteam](https://github.com/ob-vss-ss19/blatt-4-teamteam)
-1. ...
+2. Konstantin Schlosser, Benjamin Eder https://github.com/ob-vss-ss19/blatt-4-sudo_blatt4
 
 ### 09.07.19, 10:00 - 12:15
 
