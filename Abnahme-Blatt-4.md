@@ -10,6 +10,7 @@ Die Abgaben werden von Prof. Zugenmaier in der eingetragenen Reihenfolge abgenom
 2. Konstantin Schlosser, Benjamin Eder https://github.com/ob-vss-ss19/blatt-4-sudo_blatt4
 2. Eduard Bartolovic, Felix Peither https://github.com/ob-vss-ss19/blatt-4-cheeseburgerv2
 4. Dimitri Krivoj [forever_alone_2_electric_boogaloo](https://github.com/ob-vss-ss19/blatt-4-forever_alone_2_electric_boogaloo)
+5 [Loser, Dornauer](https://github.com/ob-vss-ss19/blatt-4-9a)
 
 ### 09.07.19, 10:00 - 12:15
 
