@@ -13,6 +13,7 @@ Die Abgaben werden von Prof. Zugenmaier in der eingetragenen Reihenfolge abgenom
 5. [Loser, Dornauer](https://github.com/ob-vss-ss19/blatt-4-9a)
 6. Sebastian Baumann
 https://github.com/ob-vss-ss19/blatt-4-blatt-4-baschte
+7. Joscha Behrmann [https://github.com/ob-vss-ss19/blatt-4-dago](https://github.com/ob-vss-ss19/blatt-4-dago)
 
 ### 09.07.19, 10:00 - 12:15
 
