@@ -15,6 +15,7 @@ Die Abgaben werden von Prof. Zugenmaier in der eingetragenen Reihenfolge abgenom
 https://github.com/ob-vss-ss19/blatt-4-blatt-4-baschte
 7. Joscha Behrmann [https://github.com/ob-vss-ss19/blatt-4-dago](https://github.com/ob-vss-ss19/blatt-4-dago)
 8. Diery, Willeit [https://github.com/ob-vss-ss19/blatt-4-twkd](https://github.com/ob-vss-ss19/blatt-4-twkd)
+9. Salman Alhadziev, Beniamin Bratulescu [https://github.com/ob-vss-ss19/blatt-4-cheeki_breeki](https://github.com/ob-vss-ss19/blatt-4-cheeki_breeki)
 
 ### 09.07.19, 10:00 - 12:15
 
