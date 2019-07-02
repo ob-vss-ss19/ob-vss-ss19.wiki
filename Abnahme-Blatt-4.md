@@ -18,6 +18,8 @@ https://github.com/ob-vss-ss19/blatt-4-blatt-4-baschte
 9. Salman Alhadziev, Beniamin Bratulescu [https://github.com/ob-vss-ss19/blatt-4-cheeki_breeki](https://github.com/ob-vss-ss19/blatt-4-cheeki_breeki)
 10. Vanessa Bötnagel, Julia Schäfer 
 [https://github.com/ob-vss-ss19/blatt-4-blackpinkv2](https://github.com/ob-vss-ss19/blatt-4-blackpinkv2)
+11. Nikolas Paripovic
+[blatt-4-myteam](https://github.com/ob-vss-ss19/blatt-4-myteam)
 ### 09.07.19, 10:00 - 12:15
 
 1. ...
