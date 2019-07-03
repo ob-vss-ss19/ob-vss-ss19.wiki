@@ -23,5 +23,5 @@ https://github.com/ob-vss-ss19/blatt-4-blatt-4-baschte
 12. Scalet [blatt-4](https://github.com/ob-vss-ss19/blatt-4-_)
 ### 09.07.19, 10:00 - 12:15
 
-1. ...
+1. Martin Gaiser [blatt-4-team1234](https://github.com/ob-vss-ss19/blatt-4-team1234)
 1. ...
