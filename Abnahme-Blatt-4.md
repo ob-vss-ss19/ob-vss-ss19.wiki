@@ -21,7 +21,7 @@ https://github.com/ob-vss-ss19/blatt-4-blatt-4-baschte
 11. Nikolas Paripovic
 [blatt-4-myteam](https://github.com/ob-vss-ss19/blatt-4-myteam)
 12. Scalet [blatt-4](https://github.com/ob-vss-ss19/blatt-4-_)
+13. (Abnahme schon erfolgt) Martin Gaiser [blatt-4-team1234](https://github.com/ob-vss-ss19/blatt-4-team1234)
 ### 09.07.19, 10:00 - 12:15
-
-1. Martin Gaiser [blatt-4-team1234](https://github.com/ob-vss-ss19/blatt-4-team1234)
-2. Hsieh Kai-Chun [blatt-4-howdoyouturnthison](https://github.com/ob-vss-ss19/blatt-4-howdoyouturnthison)
+ 
+1. Hsieh Kai-Chun [blatt-4-howdoyouturnthison](https://github.com/ob-vss-ss19/blatt-4-howdoyouturnthison)
